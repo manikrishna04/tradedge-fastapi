@@ -1,0 +1,1 @@
+"""TradEdge FastAPI application package."""
